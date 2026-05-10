@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rediseño de la página principal de la Municipalidad de Cholchol.">
+  <title>Municipalidad de Cholchol | Inicio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Menú principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">
+        <i class="bi bi-building"></i> Municipalidad de Cholchol
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#accesos">Accesos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#noticias">Noticias</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tramites">Trámites</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-lg-7 text-white">
+          <span class="badge bg-warning text-dark mb-3">
+            Servicios digitales municipales
+          </span>
+
+          <h1 class="display-3 fw-bold mb-4">
+            Municipalidad de Cholchol
+          </h1>
+
+          <p class="lead mb-4">
+            Acercamos información, trámites y servicios municipales a vecinas y vecinos mediante una plataforma clara, accesible y fácil de usar.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <button id="btnMostrarInfo" class="btn btn-warning btn-lg">
+              Conocer más
+            </button>
+
+            <a href="#tramites" class="btn btn-outline-light btn-lg">
+              Ver trámites
+            </a>
+          </div>
+
+          <p id="mensajeHero" class="mt-4 fw-semibold"></p>
+        </div>
+
+        <div class="col-lg-5 mt-5 mt-lg-0">
+          <div class="hero-card">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80"
+              class="img-fluid rounded mb-4"
+              alt="Comunidad participando en actividades municipales"
+            >
+
+            <h2 class="h4 fw-bold">Atención ciudadana digital</h2>
+
+            <p>
+              Plataforma orientada a facilitar el acceso a información,
+              noticias, trámites y servicios municipales desde cualquier dispositivo.
+            </p>
+
+            <div class="d-flex justify-content-between mt-4 text-center">
+              <div>
+                <strong>+15</strong>
+                <p class="mb-0">Servicios</p>
+              </div>
+
+              <div>
+                <strong>24/7</strong>
+                <p class="mb-0">Acceso web</p>
+              </div>
+
+              <div>
+                <strong>Responsive</strong>
+                <p class="mb-0">Diseño</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESOS RÁPIDOS -->
+  <section id="accesos" class="py-5 bg-light">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <h2 class="section-title">Accesos rápidos</h2>
+        <p class="text-muted">Servicios municipales más utilizados por la comunidad.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-3">
+          <div class="card quick-card text-center h-100">
+            <div class="card-body">
+              <i class="bi bi-car-front display-4 text-success"></i>
+              <h3 class="h5 mt-3">Permisos</h3>
+              <p>Consulta permisos y documentación municipal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card quick-card text-center h-100">
+            <div class="card-body">
+              <i class="bi bi-file-earmark-text display-4 text-success"></i>
+              <h3 class="h5 mt-3">Oficina de partes</h3>
+              <p>Solicitudes, cartas y trámites digitales.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card quick-card text-center h-100">
+            <div class="card-body">
+              <i class="bi bi-bank display-4 text-success"></i>
+              <h3 class="h5 mt-3">Transparencia</h3>
+              <p>Acceso a información pública municipal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card quick-card text-center h-100">
+            <div class="card-body">
+              <i class="bi bi-people display-4 text-success"></i>
+              <h3 class="h5 mt-3">Atención ciudadana</h3>
+              <p>Canales de contacto y orientación comunitaria.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Servicios y atención municipal</h2>
+        <p class="text-muted">Información clara y accesible para orientar a la comunidad en el uso de los servicios municipales.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="card service-card h-100" tabindex="0">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-text display-4 text-success"></i>
+              <h3 class="h5 mt-3">Trámites</h3>
+              <p>Consulta certificados, permisos y solicitudes municipales.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card service-card h-100" tabindex="0">
+            <div class="card-body text-center">
+              <i class="bi bi-calendar-event display-4 text-success"></i>
+              <h3 class="h5 mt-3">Actividades</h3>
+              <p>Revisa actividades comunitarias, fechas importantes y eventos locales.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card service-card h-100" tabindex="0">
+            <div class="card-body text-center">
+              <i class="bi bi-people display-4 text-success"></i>
+              <h3 class="h5 mt-3">Atención Vecinal</h3>
+              <p>Accede a orientación y canales de atención ciudadana.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTICIAS -->
+  <section id="noticias" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Noticias Municipales</h2>
+        <p class="text-muted">Información relevante para vecinas y vecinos de Cholchol.</p>
+      </div>
+
+      <div class="row g-4" id="contenedorNoticias">
+
+        <div class="col-md-4">
+          <article class="card h-100 news-card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+              class="card-img-top" alt="Reunión comunitaria municipal">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Comunidad</span>
+              <h3 class="h5">Programa de apoyo comunitario</h3>
+              <p>La municipalidad fortalece espacios de orientación ciudadana.</p>
+              <button class="btn btn-outline-success btn-sm btn-noticia" data-noticia="Programa de apoyo comunitario">
+                Leer más
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card h-100 news-card">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80"
+              class="card-img-top" alt="Atención digital en oficina">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Servicios</span>
+              <h3 class="h5">Mejoras en atención digital</h3>
+              <p>Nuevo diseño orientado a mejorar la navegación móvil.</p>
+              <button class="btn btn-outline-success btn-sm btn-noticia" data-noticia="Mejoras en atención digital">
+                Leer más
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card h-100 news-card">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80"
+              class="card-img-top" alt="Actividad cultural comunitaria">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Cultura</span>
+              <h3 class="h5">Actividades locales</h3>
+              <p>Espacios culturales y comunitarios para la comuna.</p>
+              <button class="btn btn-outline-success btn-sm btn-noticia" data-noticia="Actividades locales">
+                Leer más
+              </button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+
+      <div id="detalleNoticia" class="alert alert-success mt-4 d-none" role="alert"></div>
+    </div>
+  </section>
+
+  <!-- TRÁMITES DINÁMICOS -->
+  <section id="tramites" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title">Trámites destacados</h2>
+        <p class="text-muted"> Consulte y gestione trámites destacados de forma rápida e interactiva.</p>
+      </div>
+
+      <div class="text-center mb-4">
+        <button id="btnAgregarTramite" class="btn btn-success me-2">
+          Agregar trámite
+        </button>
+
+        <button id="btnEliminarTramite" class="btn btn-outline-danger">
+          Eliminar último
+        </button>
+      </div>
+
+      <ul id="listaTramites" class="list-group col-lg-8 mx-auto">
+        <li class="list-group-item">Solicitud de certificado municipal</li>
+        <li class="list-group-item">Permiso para actividades comunitarias</li>
+        <li class="list-group-item">Consulta de atención ciudadana</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+<section id="contacto" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Contacto ciudadano</h2>
+      <p class="text-muted"> Complete el formulario para enviar consultas, solicitudes o comentarios a la municipalidad.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <form id="formContacto" class="contact-form" novalidate>
+
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre completo</label>
+            <input type="text" id="nombre" class="form-control" placeholder="Ingrese su nombre">
+            <small id="errorNombre" class="text-danger"></small>
+          </div>
+
+          <div class="mb-3">
+            <label for="correo" class="form-label">Correo electrónico</label>
+            <input type="email" id="correo" class="form-control" placeholder="ejemplo@correo.com">
+            <small id="errorCorreo" class="text-danger"></small>
+          </div>
+
+          <div class="mb-3">
+  <label for="telefono" class="form-label">Número de teléfono</label>
+  <input type="tel" id="telefono" class="form-control" placeholder="Ej: +56 9 1234 5678">
+  <small id="errorTelefono" class="text-danger"></small>
+</div>
+
+          <div class="mb-3">
+            <label for="direccion" class="form-label">Dirección</label>
+            <input type="text" id="direccion" class="form-control" placeholder="Ingrese su dirección">
+            <small id="errorDireccion" class="text-danger"></small>
+          </div>
+
+          <div class="mb-3">
+            <label for="mensaje" class="form-label">Mensaje</label>
+            <textarea id="mensaje" class="form-control" rows="5" placeholder="Escriba su mensaje"></textarea>
+            <small id="errorMensaje" class="text-danger"></small>
+          </div>
+
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="terminos">
+            <label class="form-check-label" for="terminos">
+              Acepto los términos y condiciones para el envío de la solicitud.
+            </label>
+          </div>
+
+          <small id="errorTerminos" class="text-danger d-block mb-3"></small>
+
+          <button type="submit" class="btn btn-success w-100">
+            Enviar mensaje
+          </button>
+
+          <div id="mensajeFormulario" class="alert mt-3 d-none" role="alert"></div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS FRECUENTES -->
+<section id="faq" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Preguntas frecuentes</h2>
+      <p class="text-muted">
+        Consulte información relevante sobre servicios y atención municipal.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="list-group" id="listaPreguntas">
+          <button class="list-group-item list-group-item-action pregunta-faq" data-respuesta="Los trámites municipales pueden revisarse en la sección de trámites destacados o mediante los canales de atención ciudadana.">
+            ¿Dónde puedo revisar los trámites municipales?
+          </button>
+
+          <button class="list-group-item list-group-item-action pregunta-faq" data-respuesta="Puede comunicarse mediante el formulario de contacto disponible en este sitio web.">
+            ¿Cómo puedo contactar a la municipalidad?
+          </button>
+
+          <button class="list-group-item list-group-item-action pregunta-faq" data-respuesta="El sitio fue diseñado para funcionar en computadores, tablets y teléfonos móviles.">
+            ¿El sitio funciona en celulares?
+          </button>
+
+          <button class="list-group-item list-group-item-action pregunta-faq" data-respuesta="El rediseño incorpora navegación clara, contraste adecuado, estructura semántica y compatibilidad con distintos dispositivos.">
+            ¿Qué mejoras incorpora este rediseño?
+          </button>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div id="respuestaFaq" class="faq-box">
+          <h3 class="h5 fw-bold">Respuesta</h3>
+          <p class="mb-0">
+            Haga clic en una pregunta para visualizar la información correspondiente.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer py-4 text-white">
+  <div class="container text-center">
+    <p class="mb-1">&copy; 2026 Municipalidad de Cholchol</p>
+    <p class="mb-1">Comprometidos con el desarrollo local y la atención ciudadana.</p>
+    <p class="mb-0">Información, servicios y orientación para la comunidad.</p>
+  </div>
+</footer>
+
+<button id="btnSubir" class="btn btn-warning btn-subir" aria-label="Volver al inicio">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
